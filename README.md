@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Medicalapp · Api: API REST de citas médicas con autenticación JWT" width="100%">
+</p>
+
 # MedicalApp - API REST (Flask)
 
 API REST para la aplicación móvil MedicalApp (gestión de usuarios, médicos,
@@ -52,3 +56,9 @@ Pasos generales:
 
 > Nota: PythonAnywhere **gratuito** no sirve para esto: no incluye MySQL ni
 > permite conexiones MySQL salientes a hosts externos.
+
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
